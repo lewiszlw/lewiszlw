@@ -18,6 +18,7 @@
 
 #### 🔨 Check out my recent pull requests
 
+- [Bump version to 0.7.1](https://github.com/sundy-li/arrow_cli/pull/41) on [sundy-li/arrow_cli](https://github.com/sundy-li/arrow_cli) (today)
 - [feat: add fastrace-based tracing instrumentation](https://github.com/systemxlabs/datafusion-dist/pull/97) on [systemxlabs/datafusion-dist](https://github.com/systemxlabs/datafusion-dist) (2 weeks ago)
 - [feat: trace a job from the request that produced it (fastrace)](https://github.com/systemxlabs/datafusion-dist/pull/96) on [systemxlabs/datafusion-dist](https://github.com/systemxlabs/datafusion-dist) (2 weeks ago)
 - [Upgrade arrow to 59, sqllogictest to 0.29.1, bump version to 0.3.0](https://github.com/systemxlabs/sqllogictest-flightsql/pull/4) on [systemxlabs/sqllogictest-flightsql](https://github.com/systemxlabs/sqllogictest-flightsql) (1 month ago)
@@ -27,15 +28,14 @@
 - [docs(index): note that inexact filter results are not rechecked](https://github.com/systemxlabs/indexlake/pull/234) on [systemxlabs/indexlake](https://github.com/systemxlabs/indexlake) (1 month ago)
 - [feat(hnsw): rewrite index with in-house graph implementation](https://github.com/systemxlabs/indexlake/pull/233) on [systemxlabs/indexlake](https://github.com/systemxlabs/indexlake) (1 month ago)
 - [perf(scan): avoid double-scanning files with filter and limit/offset](https://github.com/systemxlabs/indexlake/pull/232) on [systemxlabs/indexlake](https://github.com/systemxlabs/indexlake) (1 month ago)
-- [perf(catalog): build row selection lazily from validity bitmap](https://github.com/systemxlabs/indexlake/pull/231) on [systemxlabs/indexlake](https://github.com/systemxlabs/indexlake) (1 month ago)
 
 #### 👷 Check out what I'm currently working on
 
+- [sundy-li/arrow_cli](https://github.com/sundy-li/arrow_cli) - A Native client talk with server in Flight SQL protocol (today)
 - [systemxlabs/amux](https://github.com/systemxlabs/amux) - My Agentic Development Environment. (3 weeks ago)
 - [lewiszlw/data-lake-benchmarks](https://github.com/lewiszlw/data-lake-benchmarks) -  (4 weeks ago)
 - [systemxlabs/sqllogictest-flightsql](https://github.com/systemxlabs/sqllogictest-flightsql) - A sqllogictest runner for Flight SQL protocol supported databases. (1 month ago)
 - [systemxlabs/indexlake](https://github.com/systemxlabs/indexlake) - An experimental table format with extensible index and inline table support. (1 month ago)
-- [lewiszlw/lewiszlw.github.io](https://github.com/lewiszlw/lewiszlw.github.io) - personal blog (1 month ago)
 
 #### ⭐ Check out my recent stars
 
