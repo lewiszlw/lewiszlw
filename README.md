@@ -18,7 +18,7 @@
 
 #### 🔨 Check out my recent pull requests
 
-- [Bump version to 0.7.1](https://github.com/sundy-li/arrow_cli/pull/41) on [sundy-li/arrow_cli](https://github.com/sundy-li/arrow_cli) (2 days ago)
+- [Bump version to 0.7.1](https://github.com/sundy-li/arrow_cli/pull/41) on [sundy-li/arrow_cli](https://github.com/sundy-li/arrow_cli) (3 days ago)
 - [feat: add fastrace-based tracing instrumentation](https://github.com/systemxlabs/datafusion-dist/pull/97) on [systemxlabs/datafusion-dist](https://github.com/systemxlabs/datafusion-dist) (3 weeks ago)
 - [feat: trace a job from the request that produced it (fastrace)](https://github.com/systemxlabs/datafusion-dist/pull/96) on [systemxlabs/datafusion-dist](https://github.com/systemxlabs/datafusion-dist) (3 weeks ago)
 - [Upgrade arrow to 59, sqllogictest to 0.29.1, bump version to 0.3.0](https://github.com/systemxlabs/sqllogictest-flightsql/pull/4) on [systemxlabs/sqllogictest-flightsql](https://github.com/systemxlabs/sqllogictest-flightsql) (1 month ago)
@@ -31,7 +31,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [sundy-li/arrow_cli](https://github.com/sundy-li/arrow_cli) - A Native client talk with server in Flight SQL protocol (2 days ago)
+- [sundy-li/arrow_cli](https://github.com/sundy-li/arrow_cli) - A Native client talk with server in Flight SQL protocol (3 days ago)
 - [systemxlabs/amux](https://github.com/systemxlabs/amux) - My Agentic Development Environment. (4 weeks ago)
 - [lewiszlw/data-lake-benchmarks](https://github.com/lewiszlw/data-lake-benchmarks) -  (1 month ago)
 - [systemxlabs/sqllogictest-flightsql](https://github.com/systemxlabs/sqllogictest-flightsql) - A sqllogictest runner for Flight SQL protocol supported databases. (1 month ago)
