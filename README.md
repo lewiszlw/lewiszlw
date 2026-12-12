@@ -31,7 +31,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [lewiszlw/lewiszlw-dsh-plugins](https://github.com/lewiszlw/lewiszlw-dsh-plugins) -  (today)
+- [lewiszlw/lewiszlw-dsh-plugins](https://github.com/lewiszlw/lewiszlw-dsh-plugins) -  (1 day ago)
 - [sundy-li/arrow_cli](https://github.com/sundy-li/arrow_cli) - A Native client talk with server in Flight SQL protocol (1 week ago)
 - [systemxlabs/amux](https://github.com/systemxlabs/amux) - My Agentic Development Environment. (1 month ago)
 - [lewiszlw/data-lake-benchmarks](https://github.com/lewiszlw/data-lake-benchmarks) -  (1 month ago)
@@ -39,9 +39,9 @@
 
 #### ⭐ Check out my recent stars
 
-- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (today)
-- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin. (2 days ago)
-- [summerway/pi-gogs-cli](https://github.com/summerway/pi-gogs-cli) - pi coding agent skill: gh-style CLI for Gogs — repos, issues, labels over the API; pull requests via headless webform POSTs. Python 3 stdlib only (3 days ago)
+- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (1 day ago)
+- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin. (3 days ago)
+- [summerway/pi-gogs-cli](https://github.com/summerway/pi-gogs-cli) - pi coding agent skill: gh-style CLI for Gogs — repos, issues, labels over the API; pull requests via headless webform POSTs. Python 3 stdlib only (4 days ago)
 - [metasequoiaime/msime](https://github.com/metasequoiaime/msime) - 下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。 (1 month ago)
 - [agentclientprotocol/codex-acp](https://github.com/agentclientprotocol/codex-acp) - ACP server implementation that exposes Codex CLI functionality for smoother client and IDE integration. (1 month ago)
 
