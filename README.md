@@ -39,10 +39,10 @@
 
 #### ⭐ Check out my recent stars
 
-- [kud/mcp-jenkins](https://github.com/kud/mcp-jenkins) - 🛠️ Drive Jenkins from Claude — trigger builds, watch pipelines, and manage CI/CD jobs &amp; nodes (6 days ago)
+- [kud/mcp-jenkins](https://github.com/kud/mcp-jenkins) - 🛠️ Drive Jenkins from Claude — trigger builds, watch pipelines, and manage CI/CD jobs &amp; nodes (1 week ago)
 - [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (1 week ago)
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin. (1 week ago)
-- [summerway/pi-gogs-cli](https://github.com/summerway/pi-gogs-cli) - pi coding agent skill: gh-style CLI for Gogs — repos, issues, labels over the API; pull requests via headless webform POSTs. Python 3 stdlib only (1 week ago)
+- [summerway/pi-gogs-cli](https://github.com/summerway/pi-gogs-cli) - pi coding agent skill: gh-style CLI for Gogs — repos, issues, labels over the API; pull requests via headless webform POSTs. Python 3 stdlib only (2 weeks ago)
 - [metasequoiaime/msime](https://github.com/metasequoiaime/msime) - 下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。 (1 month ago)
 
 #### 📜 Check out my recent blog posts
