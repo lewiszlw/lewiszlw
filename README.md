@@ -18,10 +18,10 @@
 
 #### 🔨 Check out my recent pull requests
 
-- [Move archived Rust demos to Archived section](https://github.com/systemxlabs/.github/pull/2) on [systemxlabs/.github](https://github.com/systemxlabs/.github) (1 day ago)
-- [Update org profile README](https://github.com/systemxlabs/.github/pull/1) on [systemxlabs/.github](https://github.com/systemxlabs/.github) (1 day ago)
-- [fix(mdb): accept SQL_FLOAT columns reported by MDBTools](https://github.com/systemxlabs/datafusion-remote-table/pull/119) on [systemxlabs/datafusion-remote-table](https://github.com/systemxlabs/datafusion-remote-table) (6 days ago)
-- [Bump version to 0.7.1](https://github.com/sundy-li/arrow_cli/pull/41) on [sundy-li/arrow_cli](https://github.com/sundy-li/arrow_cli) (3 weeks ago)
+- [Move archived Rust demos to Archived section](https://github.com/systemxlabs/.github/pull/2) on [systemxlabs/.github](https://github.com/systemxlabs/.github) (2 days ago)
+- [Update org profile README](https://github.com/systemxlabs/.github/pull/1) on [systemxlabs/.github](https://github.com/systemxlabs/.github) (2 days ago)
+- [fix(mdb): accept SQL_FLOAT columns reported by MDBTools](https://github.com/systemxlabs/datafusion-remote-table/pull/119) on [systemxlabs/datafusion-remote-table](https://github.com/systemxlabs/datafusion-remote-table) (1 week ago)
+- [Bump version to 0.7.1](https://github.com/sundy-li/arrow_cli/pull/41) on [sundy-li/arrow_cli](https://github.com/sundy-li/arrow_cli) (4 weeks ago)
 - [feat: add fastrace-based tracing instrumentation](https://github.com/systemxlabs/datafusion-dist/pull/97) on [systemxlabs/datafusion-dist](https://github.com/systemxlabs/datafusion-dist) (1 month ago)
 - [feat: trace a job from the request that produced it (fastrace)](https://github.com/systemxlabs/datafusion-dist/pull/96) on [systemxlabs/datafusion-dist](https://github.com/systemxlabs/datafusion-dist) (1 month ago)
 - [Upgrade arrow to 59, sqllogictest to 0.29.1, bump version to 0.3.0](https://github.com/systemxlabs/sqllogictest-flightsql/pull/4) on [systemxlabs/sqllogictest-flightsql](https://github.com/systemxlabs/sqllogictest-flightsql) (2 months ago)
@@ -31,18 +31,18 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [systemxlabs/.github](https://github.com/systemxlabs/.github) -  (1 day ago)
-- [systemxlabs/amux](https://github.com/systemxlabs/amux) - 基于 ACP v2 协议在 Claude Code / Codex 等 Harness 之上构建的跨多机器、多 Agent 的支持工作流和群聊模式的个人开发环境 (1 day ago)
-- [systemxlabs/datafusion-remote-table](https://github.com/systemxlabs/datafusion-remote-table) - A DataFusion table provider for executing SQL on remote databases. (6 days ago)
-- [sundy-li/arrow_cli](https://github.com/sundy-li/arrow_cli) - A Native client talk with server in Flight SQL protocol (3 weeks ago)
+- [systemxlabs/.github](https://github.com/systemxlabs/.github) -  (2 days ago)
+- [systemxlabs/amux](https://github.com/systemxlabs/amux) - 基于 ACP v2 协议在 Claude Code / Codex 等 Harness 之上构建的跨多机器、多 Agent 的支持工作流和群聊模式的个人开发环境 (2 days ago)
+- [systemxlabs/datafusion-remote-table](https://github.com/systemxlabs/datafusion-remote-table) - A DataFusion table provider for executing SQL on remote databases. (1 week ago)
+- [sundy-li/arrow_cli](https://github.com/sundy-li/arrow_cli) - A Native client talk with server in Flight SQL protocol (4 weeks ago)
 - [lewiszlw/data-lake-benchmarks](https://github.com/lewiszlw/data-lake-benchmarks) -  (1 month ago)
 
 #### ⭐ Check out my recent stars
 
-- [bitxeno/dsh-magpie-connect](https://github.com/bitxeno/dsh-magpie-connect) - 将 Magpie 网关模型快速接入 DeepSeek Harness 的插件 (5 days ago)
+- [bitxeno/dsh-magpie-connect](https://github.com/bitxeno/dsh-magpie-connect) - 将 Magpie 网关模型快速接入 DeepSeek Harness 的插件 (6 days ago)
 - [kud/mcp-jenkins](https://github.com/kud/mcp-jenkins) - 🛠️ Drive Jenkins from Claude — trigger builds, watch pipelines, and manage CI/CD jobs &amp; nodes (2 weeks ago)
 - [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (2 weeks ago)
-- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin. (2 weeks ago)
+- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin. (3 weeks ago)
 - [summerway/pi-gogs-cli](https://github.com/summerway/pi-gogs-cli) - pi coding agent skill: gh-style CLI for Gogs — repos, issues, labels over the API; pull requests via headless webform POSTs. Python 3 stdlib only (3 weeks ago)
 
 #### 📜 Check out my recent blog posts
