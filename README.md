@@ -18,8 +18,8 @@
 
 #### 🔨 Check out my recent pull requests
 
-- [Move archived Rust demos to Archived section](https://github.com/systemxlabs/.github/pull/2) on [systemxlabs/.github](https://github.com/systemxlabs/.github) (2 days ago)
-- [Update org profile README](https://github.com/systemxlabs/.github/pull/1) on [systemxlabs/.github](https://github.com/systemxlabs/.github) (2 days ago)
+- [Move archived Rust demos to Archived section](https://github.com/systemxlabs/.github/pull/2) on [systemxlabs/.github](https://github.com/systemxlabs/.github) (3 days ago)
+- [Update org profile README](https://github.com/systemxlabs/.github/pull/1) on [systemxlabs/.github](https://github.com/systemxlabs/.github) (3 days ago)
 - [fix(mdb): accept SQL_FLOAT columns reported by MDBTools](https://github.com/systemxlabs/datafusion-remote-table/pull/119) on [systemxlabs/datafusion-remote-table](https://github.com/systemxlabs/datafusion-remote-table) (1 week ago)
 - [Bump version to 0.7.1](https://github.com/sundy-li/arrow_cli/pull/41) on [sundy-li/arrow_cli](https://github.com/sundy-li/arrow_cli) (4 weeks ago)
 - [feat: add fastrace-based tracing instrumentation](https://github.com/systemxlabs/datafusion-dist/pull/97) on [systemxlabs/datafusion-dist](https://github.com/systemxlabs/datafusion-dist) (1 month ago)
@@ -31,19 +31,19 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [systemxlabs/.github](https://github.com/systemxlabs/.github) -  (2 days ago)
-- [systemxlabs/amux](https://github.com/systemxlabs/amux) - 基于 ACP v2 协议在 Claude Code / Codex 等 Harness 之上构建的跨多机器、多 Agent 的支持工作流和群聊模式的个人开发环境 (2 days ago)
+- [systemxlabs/.github](https://github.com/systemxlabs/.github) -  (3 days ago)
+- [systemxlabs/amux](https://github.com/systemxlabs/amux) - 基于 ACP v2 协议在 Claude Code / Codex 等 Harness 之上构建的跨多机器、多 Agent 的支持工作流和群聊模式的个人开发环境 (3 days ago)
 - [systemxlabs/datafusion-remote-table](https://github.com/systemxlabs/datafusion-remote-table) - A DataFusion table provider for executing SQL on remote databases. (1 week ago)
 - [sundy-li/arrow_cli](https://github.com/sundy-li/arrow_cli) - A Native client talk with server in Flight SQL protocol (4 weeks ago)
 - [lewiszlw/data-lake-benchmarks](https://github.com/lewiszlw/data-lake-benchmarks) -  (1 month ago)
 
 #### ⭐ Check out my recent stars
 
-- [bitxeno/dsh-magpie-connect](https://github.com/bitxeno/dsh-magpie-connect) - 将 Magpie 网关模型快速接入 DeepSeek Harness 的插件 (6 days ago)
+- [earendil-works/pi](https://github.com/earendil-works/pi) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI (1 day ago)
+- [cloudflare/workerd](https://github.com/cloudflare/workerd) - The JavaScript / Wasm runtime that powers Cloudflare Workers (1 day ago)
+- [bitxeno/dsh-magpie-connect](https://github.com/bitxeno/dsh-magpie-connect) - 将 Magpie 网关模型快速接入 DeepSeek Harness 的插件 (1 week ago)
 - [kud/mcp-jenkins](https://github.com/kud/mcp-jenkins) - 🛠️ Drive Jenkins from Claude — trigger builds, watch pipelines, and manage CI/CD jobs &amp; nodes (2 weeks ago)
 - [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira) (2 weeks ago)
-- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin. (3 weeks ago)
-- [summerway/pi-gogs-cli](https://github.com/summerway/pi-gogs-cli) - pi coding agent skill: gh-style CLI for Gogs — repos, issues, labels over the API; pull requests via headless webform POSTs. Python 3 stdlib only (3 weeks ago)
 
 #### 📜 Check out my recent blog posts
 
